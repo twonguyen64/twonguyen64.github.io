@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Tu Nguyen - EE Student Portfolio</title>
+    <link rel="icon" type="image/x-icon" href="/icons/opamp.png">
+    
+</head>
+<body>
+    <div id="page-header">
+        <div id="name">
+            Tu Nguyen | Portfolio
+        </div>
+        <div id="nav-bar">
+            <div id="nav-path">
+                <span id="home-button" class="nav-location current-page">
+                    <img id="home-button-img" class="icon" src="icons/radio-tower.svg"/>
+                    Home
+                </span>
+            </div>
+            <div id="contact-info-box">
+                <span>
+                    <a href="https://www.linkedin.com/in/tunguyen64/">LinkedIn</a>
+                    <img src="icons/linkedin-logo.png">
+                </span>
+                <span>
+                    <a href="https://github.com/twonguyen64/">Github</a>
+                    <img class="icon" src="icons/github-logo.png">
+                </span>
+            </div>
+        </div>
+    </div>
+    <div id="main-wrapper">
+        <div id="main">
+            <!--This is where the page content will differ-->
+            <div id="about-wrapper">
+                <div id="about">
+                    <div id="about-animation"></div>
+                    <div id="about-text">
+                        <p>I'm a third-year electrical engineering student at TMU, with a keen passion 
+                        for all things signals related! My areas of interest include analog hardware design, digital signal processing, as well as power electronics and CAD modelling.
+
+                        </p>
+                        <p>Below is a compliation of some of the projects I've worked on during 
+                            my time as a student.
+                        </p>
+                    </div>
+                </div>
+                <div id="about-img"></div>
+            </div>
+            <div id="project-list">
+                <div class="project"> <!--TRAJECTILESIM-->
+                    <div class="project-info">
+                        <div class="project-title-wrapper">
+                            <span class="project-title">KINEMATICS SIMULATOR WEBSITE</span>
+                            <span class="project-date-range">Jun 2025 - Jul 2025</span>
+                        </div>
+                        <div class="project-description">
+                            Built with HTML, CSS, and a whole lot of Javascript, this comprehensive simulator 
+                            gives students the ability to simulate, plot, and solve any 2D kinematic system.
+                            Its features include:
+                            <ul>
+                                <li>User inputs for time, acceleration, initial velocity & displacement for both x-y components.</li>
+                                <li>Fully interactive x-y plane with a draggable projectile.</li>
+                                <li>Custom algorithm that solves the given kinematic system, then logs & displays its steps.</li>
+                                <li>Plots for velocity & acceleration, implemented using the Chart.js library</li>
+                                <li>A simulation "replay" feature to pinpoint the state of the projectile at an exact timestamp.</li>
+                            </ul>
+                            
+                        </div>
+                         <div class="project-links">
+                            <a href="https://twonguyen64.github.io/TrajectileSim/">Website Link</a>
+                            <a href="https://github.com/twonguyen64/TrajectileSim">Github Repo</a>
+                            <span class="project-read-more">
+                                <img class="project-waveform" src="icons/waveform.gif">
+                            </span>
+                        </div>
+                    </div>
+                    <div class="project-img-wrapper">
+                        <img class="project-img" src="project-previews/trajectilesim.jpg"/
+                        style="object-position: 36% 0;">
+                    </div>
+                </div>
+                <div class="project"> <!--RIPPLEGEN-->
+                    <div class="project-info">
+                        <div class="project-title-wrapper">
+                            <span class="project-title">WAVE PHYSICS SIMULATOR</span>
+                            <span class="project-date-range">May 2025 - Jun 2025</span>
+                        </div>
+                        <div class="project-description">
+                            This website was developed as a teaching aid for the students I tutored, to help in visualizing how standing waves are generated.
+                            This simulator features real-time interaction with multiple phenomena like interference, reflection, standing waves and wave transmission. 
+                        </div>
+                        <div class="project-links">
+                            <a href="https://twonguyen64.github.io/RippleGen/">Website Link</a>
+                            <a href="https://github.com/twonguyen64/RippleGen">Github Repo</a>
+                            <span class="project-read-more">
+                                <img class="project-waveform" src="icons/waveform.gif">
+                            </span>
+                        </div>
+                    </div>
+                    <div class="project-img-wrapper">
+                        <img class="project-img" src="project-previews/ripplegen.jpg"/>
+                    </div>
+                </div>
+
+                <div class="project"> <!--PENNYPINCHER-->
+                    <div class="project-info">
+                        <div class="project-title-wrapper">
+                            <span class="project-title">BUDGETING PWA</span>
+                            <span class="project-date-range">Jul 2025 - Ongoing</span>
+                        </div>
+                        <div class="project-description">
+                            A progressive web app for mobile devices that is a minimalist budgeting tool. 
+                            <br><br>
+                            Developed using SolidJS, the app implements the IndexedDB API, enabling large amounts of user data (such as transactions list, budget sheet and savings goals) to be stored in a local database. 
+                            <br>
+                            Since PWA data is tied to the user's web browser, I coded a feature to easily import & export the database to file as a backup.
+                            
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/twonguyen64/PennyPincher">Github Repo</a>
+                            <span class="project-read-more">
+                                <img class="project-waveform" src="icons/waveform.gif">
+                            </span>
+                        </div>
+                    </div>
+                    <div class="project-img-wrapper">
+                        <img class="project-img" src="project-previews/pennypincher.jpg"
+                        style="object-position: 30% 0;"/>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</body>
+</html>
